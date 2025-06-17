@@ -4,3 +4,4 @@ Projekt je bil izdelan v okviru študijskega projekta Umetna inteligenca v avton
 
 Vsebina dokumentacije:
 * [Projektne specifikacije](https://github.com/Nepozorni/Nepozorni-Main/wiki/Projektne-specifikacije)
+* [Izvedene lastnosti](https://github.com/Nepozorni/Nepozorni-Main/wiki/Izvedene-lastnosti-(features))

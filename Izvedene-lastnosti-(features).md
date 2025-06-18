@@ -5,7 +5,7 @@ Za pridobivanje ocene pozornosti voznika smo želeli, da bo po nalaganju video p
 Ko zaganjamo modele in video posnetek ni optimalno, da aplikacija zamrzne. Ta problem razrešimo z implementacijo delavske funkcije v svoji niti, ki kliče oba modela ločeno od niti glavnega programa, da aplikacija ostane interaktivna. Ta delavska funkcija tudi kliče ocenjevalno (evalvacijsko) funkcijo.
 
 # Evalvacija pozornosti
-Aplikcacija temelji nad ugibanjem modelov, da vemo, kako prisoten voznik avtomobila dejansko je. Za to smo naredili funkcijo `evaluate`, ki prejme napoved modela rok in glave, ter število sekund odkar je bil prejšnje ugibanje drugačno. Ta rezultat se potem prikaže na grafičnemu vmesniku aplikacije na sredini, pod video posnetkom in izpisu modelov in nad prikazom točk na sliki in log izpisom. Ta prikaz potem izpiše oceno, odbitek in izpis, če voznik je ali ni pozoren med vožnjo, kjer je prag ocena 70 %.
+Aplikcacija temelji nad ugibanjem modelov, da vemo, kako prisoten voznik avtomobila dejansko je. Za to smo naredili funkcijo `evaluate`, ki prejme napoved modela rok in glave, ter število sekund odkar je bil prejšnje ugibanje drugačno. Ta rezultat se potem prikaže na grafičnemu vmesniku aplikacije na sredini, pod video posnetkom in izpisu modelov in nad prikazom točk na sliki in log izpisom. Ta prikaz potem izpiše oceno, odbitek in izpis, če voznik je ali ni pozoren med vožnjo, kjer je prag ocena pozornosti `70 %`.
 
 # Interaktivni prikaz točke na sliki
 Med zaganjanjem programa smo želeli imeti nek prikaz, da vidimo kam voznik avtomobila gleda. To so potem naredili tako, da smo vseh devet območij definirali z uporabo slike notranjosti avtomobila in devet prosojnih "škatel", kjer se glede na sigurnost vsake točke pobarva bolj neprosojno in zeleno.

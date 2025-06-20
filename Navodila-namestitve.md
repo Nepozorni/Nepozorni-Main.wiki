@@ -1,7 +1,7 @@
 Pri sistemih Windows in Linux imamo podobno instalacijo, vendar je nekaj razlik. Pomembno je instalirati programe, ki so pogoj za delovanje aplikacije, vzpostaviti virtualno okolje in pravilne python knjižnice.
 Namestitev poteka proti ukaznega poziva. 
 # Windows 🪟 
-## namestitev potrebnih programov
+## Namestitev potrebnih programov
 ```
 > winget install --id=Python.Python.3
 > winget install --id=Git.Git
@@ -31,7 +31,7 @@ Namestitev poteka proti ukaznega poziva.
 ```
 
 # GNU/Linux 🐧 
-## namestitev potrebnih programov
+## Namestitev potrebnih programov
 Prvo stopnjo bo treba instalirati glede na vašo distribucijo, napisane so najbolj uporabljene.
 ### Debian in Ubuntu
 ```

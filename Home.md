@@ -5,4 +5,5 @@ Projekt je bil izdelan v okviru študijskega projekta Umetna inteligenca v avton
 Vsebina dokumentacije:
 * [Projektne specifikacije](1.-Projektne-specifikacije)
 * [Navodila namestitve](2.-Navodila-namestitve)
+* [Ključni primer uporabe](3.-Ključni-primer-uporabe)
 * [Izvedene lastnosti](3.-Izvedene-lastnosti-(features))

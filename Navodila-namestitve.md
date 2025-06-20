@@ -1,9 +1,10 @@
 Pri sistemih Windows in Linux imamo podobno instalacijo, vendar je nekaj razlik. Pomembno je instalirati programe, ki so pogoj za delovanje aplikacije, vzpostaviti virtualno okolje in pravilne python knjižnice.
+Namestitev poteka proti ukaznega poziva. 
 # Windows 🪟 
-Instalirali bomo preko ukaznega poziva. 
-## Instalacija pogojnih aplikacij
+## namestitev potrebnih programov
 ```
-> winget install python git.git 
+> winget install --id=Python.Python.3
+> winget install --id=Git.Git
 > py -m ensurepip --upgrade
 ```
 
@@ -30,7 +31,7 @@ Instalirali bomo preko ukaznega poziva.
 ```
 
 # GNU/Linux 🐧 
-## Instalacija pogojnih aplikacij
+## namestitev potrebnih programov
 Prvo stopnjo bo treba instalirati glede na vašo distribucijo, napisane so najbolj uporabljene.
 ### Debian in Ubuntu
 ```
@@ -67,8 +68,13 @@ $ pip install pillow opencv-python prometheus_client gputil psutil paho-mqtt
 $ python3 app.py
 ```
 
-# MacOS (Instalacija z Homebrew)🍎 
-## Instalacija pogojnih aplikacij
+# MacOS🍎 
+## namestitev potrebnih programov
+### Namestitev Homebrew
+```
+$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+### Namestitev ostalih programov
 ```
 $ brew install python git
 ```

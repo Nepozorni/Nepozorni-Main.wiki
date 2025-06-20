@@ -28,63 +28,19 @@ Instalirali bomo preko ukaznega poziva.
 > python3.exe app.py
 ```
 
-# Debian in Ubuntu
+# GNU/Linux
+Prvo stopnjo bo treba instalirati glede na vašo distribucijo, napisane so najbolj uporabljene.
+### Debian in Ubuntu
 ```
-$ sudo apt install python3 git 
+$ sudo apt install python3-dev git 
 ```
-
-## Kloniranje repozitorija na osebni stroj. 
+### RHEL in Fedora
 ```
-$ git clone https://github.com/Nepozorni/Nepozorni-Main.git 
-$ cd ./Nepozorni-Main
+$ sudo dnf install python3 git
 ```
-
-## Ustvarjanje virtualnega območja
+### Arch Linux
 ```
-$ python3 -m venv .venv
-$ source ./.venv/bin/activate
-```
-
-## Instaliranje knjižnjic
-```
-$ pip install pillow opencv-python prometheus_client gputil psutil paho-mqtt
-```
-
-## Zagon aplikacije
-```
-$ python3 app.py
-```
-
-# Red Hat in Fedora
-```
-$ sudo dnf install python3 git 
-```
-
-## Kloniranje repozitorija na osebni stroj. 
-```
-$ git clone https://github.com/Nepozorni/Nepozorni-Main.git 
-$ cd ./Nepozorni-Main
-```
-
-## Ustvarjanje virtualnega območja
-```
-$ python3 -m venv .venv
-$ source ./.venv/bin/activate
-```
-
-## Instaliranje knjižnjic
-```
-$ pip install pillow opencv-python prometheus_client gputil psutil paho-mqtt
-```
-
-## Zagon aplikacije
-```
-$ python3 app.py
-```
-
-# Arch Linux 
-```
-$ pacman -S python3 git 
+$ pacman -S python git
 ```
 
 ## Kloniranje repozitorija na osebni stroj. 
